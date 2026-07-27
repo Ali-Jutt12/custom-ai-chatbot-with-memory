@@ -1,0 +1,49 @@
+/* Background */
+.stApp{
+background:#0E1117;
+color:white;
+}
+
+/* Sidebar */
+section[data-testid="stSidebar"]{
+background:#161B22;
+}
+
+/* Title */
+h1{
+color:#00E5FF;
+text-align:center;
+font-weight:bold;
+}
+
+/* Buttons */
+.stButton>button{
+width:100%;
+border-radius:12px;
+background:#00E5FF;
+color:black;
+font-weight:bold;
+transition:0.3s;
+}
+
+.stButton>button:hover{
+background:#00b8d4;
+}
+
+/* Chat Input */
+.stChatInput input{
+border-radius:15px;
+}
+
+/* Chat Bubble */
+[data-testid="stChatMessage"]{
+background:#1E293B;
+padding:12px;
+border-radius:12px;
+margin-bottom:10px;
+}
+
+/* Footer */
+footer{
+visibility:hidden;
+}
